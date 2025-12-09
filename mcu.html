@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>navbar</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+       footer ul{
+            list-style:none;
+        }
+        footer ul li a{
+            text-decoration:none;
+            color:white;
+        }
+        footer{
+            background-color: black;
+            padding-bottom: 20px;
+             padding-top: 20px;
+        
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg bg-danger mb-4">
+            <div class="navbar-brand d-flex">
+            <a class="navbar-brand text-light" href="mcu.html">MCU</a>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Marvel_Logo.svg/1200px-Marvel_Logo.svg.png" width="70px">
+            </div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navBar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navBar">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                <li class="nav-item"><a  class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a  class="nav-link" href="contact.html">ContactUs</a></li>
+                 <li class="nav-item"><a  class="nav-link active" href="comics.html">Comics</a></li>
+                  <li class="nav-item"><a  class="nav-link disabled" href="#">More</a></li>
+                  <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Merchandise</a>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Buy merchandise</a></li>
+                <li><a class="dropdown-item" href="#">Buy Comics</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="#">Games</a></li>
+            </ul>
+                  </li>
+            </ul>
+            </div>
+        </nav>
+    </header>
+    <div class="container-fluid">
+        <div class="row" style="text-align: center;">
+            <div class="col-md-6 p-5">
+                <h1>Welcome to Marvel Universe</h1>
+                <p>The Marvel Universe is a thrilling world of superheroes, epic battles, and powerful stories. Featuring iconic characters like Iron Man, Spider-Man, and Captain America, Marvel connects its films and series into one epic journey full of action, emotion, and adventure.</p>
+            </div>
+    <!-- <div class="col-md-6">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzP9YfWB6_lbkvviNWOkigGbuwxuGYzmcG-Q&s" alt="mcu">
+            </div> -->
+            <div class="col-md-6">
+                <div id="carouselExample" class="carousel slide">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active"></button>
+                        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1"></button>
+                        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2"></button>
+
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="https://www.hollywoodinsider.com/wp-content/uploads/2020/08/Hollywood-Insider-Marvel-Cinematic-Universe-Success.jpg"   class=" d-block w-100 img-fluid" alt="mcu">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://cdn.marvel.com/content/1x/avengers_2.jpg"   class=" img-fluid " alt="img">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/b0bf8e72513047.5bea2573548b6.jpg"  class="img-fluid" alt="img">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-slide="prev" data-bs-target="#carouselExample">
+                    <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button"  data-bs-slide="next" data-bs-target="#carouselExample">
+                    <span class="carousel-control-next-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+<div class="cards d-flex flex-wrap mt-4" style="justify-content: center; gap:5px;">  
+    
+<div class="card" style="width: 20rem;">
+  <div class="card-header">
+    <img src="https://cdn.marvel.com/content/1x/spidermanbrandnewday_lob_crd_01.jpg" alt="Rainforest" width="300px">
+  </div>
+  <div class="card-body">
+    <h5>Spider-Man: Brand New Day</h5>
+    <p>JUL 31, 2026</p>
+  </div>
+  <div class="card-footer" style="display: flex; justify-content: flex-end;">
+    <button class="btn btn-outline-warning">
+        Details
+    </button>
+  </div>
+</div>
+<div class="card" style="width: 20rem;">
+  <div class="card-header">
+    <img src="https://cdn.marvel.com/content/1x/avengersdoomsday_lob_crd_01.jpg" alt="Rainforest" width="300px">
+  </div>
+  <div class="card-body">
+    <h5>Avengers: Doomsday</h5>
+    <p>DEC 18, 2026</p>
+  </div>
+  <div class="card-footer" style="display: flex; justify-content: flex-end;">
+    <button class="btn btn-outline-warning">
+        Details
+    </button>
+  </div>
+</div>
+<div class="card" style="width: 20rem;">
+  <div class="card-header">
+    <img src="https://cdn.marvel.com/content/1x/blade_lob_crd_01.jpg" alt="Rainforest" width="300px">
+  </div>
+  <div class="card-body">
+    <h5>Blade</h5>
+  </div>
+  <div class="card-footer" style="display: flex; justify-content: flex-end;">
+    <button class="btn btn-outline-warning">
+        Details
+    </button>
+  </div>
+</div>
+<div class="card" style="width: 20rem;">
+  <div class="card-header">
+    <img src="https://cdn.marvel.com/content/1x/avengerssecretwars_lob_crd_02.jpg" alt="Rainforest" width="300px">
+  </div>
+  <div class="card-body">
+    <h5>Avengers: Secret Wars</h5>
+    <p>DEC 17, 2027</p>
+  </div>
+  <div class="card-footer" style="display: flex; justify-content: flex-end;">
+    <button class="btn btn-outline-warning">
+        Details
+    </button>
+  </div>
+</div>
+<div class="card" style="width: 20rem;">
+  <div class="card-header">
+    <img src="https://cdn.marvel.com/content/1x/thefantasticfourfirststeps_lob_crd_03.jpg" alt="Rainforest" width="300px">
+  </div>
+  <div class="card-body">
+    <h5>The Fantastic Four: First Steps</h5>
+    <p>JUL 25, 2025</p>
+  </div>
+  <div class="card-footer" style="display: flex; justify-content: flex-end;">
+    <button class="btn btn-outline-warning">
+        Details
+    </button>
+  </div>
+</div>
+<div class="card" style="width: 20rem;">
+  <div class="card-header">
+    <img src="https://cdn.marvel.com/content/1x/antmanandthewaspquantumania_lob_crd_03.jpg" alt="Rainforest" width="300px">
+  </div>
+  <div class="card-body">
+    <h5>Ant-Man and The Wasp: Quantumania</h5>
+    <p>2023</p>
+  </div>
+  <div class="card-footer" style="display: flex; justify-content: flex-end;">
+    <button class="btn btn-outline-warning">
+        Details
+    </button>
+  </div>
+</div>
+<div class="card" style="width: 20rem;">
+  <div class="card-header">
+    <img src="https://cdn.marvel.com/content/1x/blackpantherwakandaforever_lob_crd_06.jpg" alt="Rainforest" width="300px">
+  </div>
+  <div class="card-body">
+    <h5>Black Panther: Wakanda Forever</h5>
+   <p>2022</p>
+  </div>
+  <div class="card-footer" style="display: flex; justify-content: flex-end;">
+    <button class="btn btn-outline-warning">
+        Details
+    </button>
+  </div>
+</div>
+</div>
+<footer>
+        <p style="text-align: center; color:white;">&copy;2025 DMR.All rights reserved</p>
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/003190fe-69ae-4c44-a103-4af411c991ca/ddh31xj-d2ac43af-8cec-4e21-9a8e-cdcf1fb53ba1.png/v1/fill/w_400,h_420/marvel_m_icon_by_ljest2004_ddh31xj-fullview.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NDIwIiwicGF0aCI6IlwvZlwvMDAzMTkwZmUtNjlhZS00YzQ0LWExMDMtNGFmNDExYzk5MWNhXC9kZGgzMXhqLWQyYWM0M2FmLThjZWMtNGUyMS05YThlLWNkY2YxZmI1M2JhMS5wbmciLCJ3aWR0aCI6Ijw9NDAwIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.EXCrBIn3xPNkKynNKqhkPGWpVt2ff4qPoISQi_B6L6w" alt="logo" width="100px">
+
+                </div>
+                <div class="col-md-4">
+                    <h4 style="color:white;">Quick Links</h4>
+                    <ul>
+                        <li><a  href="#">Home</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">ContactUs</a></li>
+                        <li><a href="#">Comics</a></li>
+                        <li><a href="#">Merchandise</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h4 style="color:white;">More Links</h4>
+                    <ul>
+                         <li><a href="#">Help</a></li>
+                          <li><a href="#">Terms and Policies</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>
